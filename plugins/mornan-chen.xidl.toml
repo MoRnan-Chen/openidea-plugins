@@ -1,0 +1,6 @@
+repository = "https://github.com/MoRnan-Chen/openidea-xidl"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/MoRnan-Chen/openidea-xidl/releases/download/v0.1.0/mornan-chen.xidl-0.1.0.oiplugin"
+sha256 = "a0650fb468b1ab66672a90c4340ff1a1c9cea757e7b6672d77c30a85c11b5712"
