@@ -14,3 +14,8 @@ sha256 = "9f77ab4953fde1d5c2c56136c70f2db030158bd7208625ac2b5e1e2778148216"
 version = "0.2.0"
 package = "https://github.com/MoRnan-Chen/openidea-xidl/releases/download/v0.2.0/mornan-chen.xidl-0.2.0.oiplugin"
 sha256 = "ebbf99ad34e314280bec87d295e7ec4cfe2dadd1da3566736f5f1aec70b18604"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/MoRnan-Chen/openidea-xidl/releases/download/v0.3.0/mornan-chen.xidl-0.3.0.oiplugin"
+sha256 = "7fe868006db4e4e22f80968c0eab1730373db676cc05eb65b26f880b771dbac9"
